@@ -1,3 +1,28 @@
+let usuarios = [
+    {
+        nome:"Felipe Marinho",
+        email:"felipe.marinho.lima@hotmail.com",
+        senha:"1234",
+        }, 
+        
+        {
+        nome:"yasmim",
+        email:"yasmin@hotmail.com",
+        senha:"5678",
+
+        },
+
+        {
+         nome:"mario",
+         email:"mario@hotmail.com",
+         senha:"9102",
+        }, 
+
+        {
+
+        }
+]
+
 
 
 function login(){
